@@ -23,8 +23,8 @@ Perfect for multiplayer servers or singleplayer worlds.
 | `/adhkar`            | Send a random adhkar immediately                 |
 | `/adhkar help`       | Show help menu                                   |
 | `/adhkar reload`     | Reload `adhkar.json` without restarting          |
-| `/lang ar`           | Switch to Arabic language                        |
-| `/lang en`           | Switch to English language                       |
+| `/adhkar ar`           | Switch to Arabic language                        |
+| `/adhkar en`           | Switch to English language                       |
 
 ---
 
